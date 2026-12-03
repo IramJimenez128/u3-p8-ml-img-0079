@@ -5,9 +5,9 @@ import seaborn as sns
 from sklearn.preprocessing import StandardScaler
 from sklearn.cluster import KMeans
 import os
+# Iram Jimenez NC = 0079
 # Creamos la carpeta 'datos' si no existe
 os.makedirs("datos", exist_ok=True)
-
 # Simulamos datos de 12 clientes de una tienda en línea
 # Ejercicio No 31: Detección de perfiles de tráfico de red (Ciberseguridad)
 datos_trafico_red = {
