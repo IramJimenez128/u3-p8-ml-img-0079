@@ -1,0 +1,13 @@
+IP_Origen,Paquetes_Por_Seg,Puertos_Distintos,Comportamiento
+192.168.1.10,50,2,Navegación Web
+192.168.1.11,65,3,Correo
+192.168.1.12,45,2,Navegación Web
+192.168.1.13,70,4,Ofimática
+192.168.1.14,9500,150,Ataque DDoS
+192.168.1.15,11000,200,Escaneo Puertos
+192.168.1.16,10200,180,Ataque DDoS
+192.168.1.17,12000,220,Botnet
+192.168.1.18,800,12,Streaming 4K
+192.168.1.19,950,15,Videollamada
+192.168.1.20,750,10,Descarga
+192.168.1.21,900,14,Streaming 4K
